@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#7d668f">
+  <meta name="description" content="NT APP – thư viện y khoa và công cụ EBM dành cho bác sĩ.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>NT APP – Medical Evidence Center</title>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">NT</div><div><strong>NT APP</strong><small>MEDICAL EVIDENCE CENTER</small></div></div>
+  <button id="installBtn" class="install hidden">Cài đặt</button>
+</header>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="side-label">KHÔNG GIAN LÀM VIỆC</div>
+    <button class="nav active" data-page="home">⌂ <span>Tổng quan</span></button>
+    <button class="nav" data-page="topics">▤ <span>Chuyên đề</span></button>
+    <button class="nav" data-page="pubmed">⌕ <span>PubMed</span></button>
+    <button class="nav" data-page="pico">◎ <span>EBM / PICO</span></button>
+    <button class="nav" data-page="guidelines">✚ <span>Guidelines</span></button>
+    <button class="nav" data-page="library">▣ <span>Thư viện của tôi</span><b id="savedCount">0</b></button>
+    <div class="side-note">Bản độc lập · dữ liệu lưu trên thiết bị</div>
+  </aside>
+  <main id="main" class="main"></main>
+</div>
+<footer>NT APP · Công cụ học tập và tra cứu y văn · Không thay thế hướng dẫn chuyên môn hoặc quyết định lâm sàng.</footer>
+<script src="app.js"></script>
+</body>
+</html>
